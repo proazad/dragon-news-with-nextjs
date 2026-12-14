@@ -108,7 +108,7 @@ export default function HomePage() {
         </section>
       </section>
 
-      <footer className="bg-slate-950 text-slate-300">
+      <footer id="about" className="bg-slate-950 text-slate-300">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-3">
           <div>
             <p className="font-serif text-2xl font-black text-white">Dragon News</p>
@@ -123,9 +123,9 @@ export default function HomePage() {
           <div>
             <p className="font-bold text-white">About</p>
             <ul className="mt-3 space-y-2 text-sm">
-              <li><a href="/about" className="hover:text-white">About us</a></li>
-              <li><a href="/contact" className="hover:text-white">Contact</a></li>
-              <li><a href="/news" className="hover:text-white">All news</a></li>
+              <li><a href="#about" className="hover:text-white">About us</a></li>
+              <li><a href="#about" className="hover:text-white">Contact</a></li>
+              <li><a href="#latest" className="hover:text-white">All news</a></li>
             </ul>
           </div>
         </div>
